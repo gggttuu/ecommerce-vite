@@ -80,34 +80,34 @@
 ### 1. 状态管理（Redux Toolkit）
 
 - productsSlice.js
- - allProducts：所有商品（由 Mock.js 一次性生成）
- - filtered：根据筛选和排序计算后的商品列表
- - filter：当前筛选条件（分类、价格区间、排序方式）
- - pagination：分页信息（当前页、每页数量）
- - 提供的 action：
-  - setCategory：设置分类
-  - setPriceRange：设置价格区间
-  - setSort：设置排序方式
-  - setPage：切换分页
+  - allProducts：所有商品（由 Mock.js 一次性生成）
+  - filtered：根据筛选和排序计算后的商品列表
+  - filter：当前筛选条件（分类、价格区间、排序方式）
+  - pagination：分页信息（当前页、每页数量）
+  - 提供的 action：
+    - setCategory：设置分类
+    - setPriceRange：设置价格区间
+    - setSort：设置排序方式
+    - setPage：切换分页
 
 - cartSlice.js
- - items：购物车商品列表（包含 id、名称、价格、数量、规格描述）
- - visible：购物车抽屉是否显示
- - 提供的 action：
-  - addToCart：加入购物车（同一商品+同一规格会合并数量）
-  - removeFromCart：移除某一项
-  - changeQuantity：修改数量
-  - clearCart：清空购物车
-  - toggleCart：显示 / 隐藏购物车抽屉
+  - items：购物车商品列表（包含 id、名称、价格、数量、规格描述）
+  - visible：购物车抽屉是否显示
+  - 提供的 action：
+    - addToCart：加入购物车（同一商品+同一规格会合并数量）
+    - removeFromCart：移除某一项
+    - changeQuantity：修改数量
+    - clearCart：清空购物车
+    - toggleCart：显示 / 隐藏购物车抽屉
 
 ### 2. 数据模拟（Mock.js）
 
 - 在 src/mock/products.js 中使用 Mock.js 自动生成 50 条商品数据，包括：
- - 随机中文标题、描述
- - 随机分类（手机 / 电脑 / 耳机 / 家电）
- - 随机价格、销量
- - 使用 Random.image 生成不同底色的占位图
- - 固定的规格字段（颜色、容量）
+  - 随机中文标题、描述
+  - 随机分类（手机 / 电脑 / 耳机 / 家电）
+  - 随机价格、销量
+  - 使用 Random.image 生成不同底色的占位图
+  - 固定的规格字段（颜色、容量）
 
 ### 3. 组件拆分与通信
 
@@ -118,9 +118,9 @@
 ### 4. 响应式布局
 
 - 使用 Ant Design 的 Row、Col 栅格系统进行响应式布局：
- - xs={12}：手机端每行 2 个商品
- - sm={8}：平板端每行 3 个商品
- - md={6} / lg={6}：桌面端每行 4 个商品
+  - xs={12}：手机端每行 2 个商品
+  - sm={8}：平板端每行 3 个商品
+  - md={6} / lg={6}：桌面端每行 4 个商品
 
 - 顶部筛选条使用 Row + Col，在窄屏时自动换行。
 
@@ -134,15 +134,7 @@
 - 浏览器访问：http://localhost:5173/
 
 
-
-
-
-
-
-
-
-
-## 四、项目结构
+## 七、项目结构
 
 ```text
 ecommerce-vite
